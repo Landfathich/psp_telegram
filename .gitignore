@@ -2,7 +2,7 @@
 EBOOT.PBP
 *.elf
 *.o
-*.sfo
+*.SFO
 
 # Временные файлы
 *~
@@ -11,3 +11,6 @@ EBOOT.PBP
 # Папки сборки
 build/
 EOF
+
+# IDE
+.vscode/
